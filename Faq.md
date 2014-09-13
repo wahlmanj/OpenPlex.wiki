@@ -1,0 +1,19 @@
+## Frequently asked questions:
+
+* The app is running slow: The app appears to be running slow in some cases usually slow Internet service providers (ISP's). When a user clicks the new users install on the welcome screen it git clones two GitHub's and pulls in all ip address (external and local for use later). If you are running 0.2.6 or above you can update the code which only git clones one GitHub by selecting update (existing users). It cannot be stress enough wait for the Progress bars to complete before continuing to the next step. If you force close the app is cause errors since the macro was not allowed to complete the proper installation procedure.
+
+* I am a new user help me!: The best thing to do when you are a new users is to remain patient, It cannot be stress enough wait for the Progress bars to complete before continuing to the next step. Now this is the proper way to install a PlexConect via OpenPlex. Install code (new users) in settings tab, Install Command line tools, PIL/Pillow and choose a theme (GitHub) in the Theme tab. Next Choose a hijack to generate certs (if needed) and hijack the selected on on your aTV. Use the aTV setup guide and Follow instructions to change the DNS on your aTV and delete old certs from aTV profile page in the aTV settings if they exist then Load the Cert URL via network method to aTV. Once certs have been loaded restart the aTV from itself thru the aTV settings App, once the aTV boots back up try the Hijacked app. If it works (you see the PlexConnect screen) Its highly recommend going to the advanced tab a performing the backup all option to make life a lot easier for you in the future.
+
+* How do I switch themes: Actually pretty easily if you used the backed up all option. You simply switch if that option was used by choosing a theme then restoring all. This makes life A LOT easier when switching and prevents loading certs 24/7.
+
+* Why is there so many options in the advanced tab: Its still a work in progress but the main ones you should use are backup all and restore all unless a theme developer. Another ones recommended are Plex Icon, UAS and Auto Update. Plex Icon loads a custom icon to your aTV and restarts PlexConnect to serve the icon to your aTV during a Restore process thru the aTV menu. More info here: [Tutorial](https://forums.plex.tv/index.php/topic/108332-openplex-osx-app/page-17/ post# 338. UAS installs a custom Plex icon to current users PMS (if installed in the users directory). Auto Update installs a custom plist into /Library/LaunchDaemons to check every 6 hours for a Github (theme) update.
+
+* What is WebConnect: WebConnect is an optional way to manage PlexConnect on any device and web browser anywhere in the world jailbroken or not. Install Installs WebConnect and preference pane. Update Updates WebConnect to latest Release. Uninstall Uninstalls WebConnect. Installer Views the Installer list cgi based view. Default Views the IOS iPad tuned cgi based view. IOS Views Any IOS device cgi based view. List Views List cgi based view.
+
+* What is Donate: Roadmap is the PlexConnect Roadmap. Wiki is the PlexConnect Wiki. Forum is the PlexConnect Forum. Donate button provided and is strictly optional. We appreciate any support that can be provided for this free OpenSource app
+
+* What is the menubar options for: Once you complete the installation close the installer window and open the menubar to control PlexConnect with minimal buttons. Start, Stop, Restart, update, Log, View 
+Installer App and exit app
+
+* How do I uninstall the app: Just click uninstall from the Settings Tab.
+   
