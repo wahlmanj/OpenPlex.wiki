@@ -68,16 +68,16 @@ check the log or quit the app by clicking the exit icon.
 
 ## WebConnect - Manage PlexConnect anywhere on any device jailbroken or not!
 
-Install: Installs WebConnect and prefrence pane
-Update: Updates WebConnect to latest Release
-Uninstall: Uninstalls WebConnect 
-Installer View: Installer list cgi based view
-Default View: IOS IPad tuned cgi based view
-IOS View: Any IOS device cgi based view
-List View: List cgi based view
+- Install: Installs WebConnect and prefrence pane
+- Update: Updates WebConnect to latest Release
+- Uninstall: Uninstalls WebConnect 
+- Installer View: Installer list cgi based view
+- Default View: IOS IPad tuned cgi based view
+- IOS View: Any IOS device cgi based view
+- List View: List cgi based view
 
 ## Donate
 
-Roadmap: PlexConnect Roadmap
-Wiki: PlexConnect Wiki
-Forum: PlexConnect Forum
+- Roadmap: PlexConnect Roadmap
+- Wiki: PlexConnect Wiki
+- Forum: PlexConnect Forum
