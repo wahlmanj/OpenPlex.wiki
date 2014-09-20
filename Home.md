@@ -9,6 +9,8 @@
 - Restore backup or extras or skip this step 
 - Choose app to Hijack on aTV
 - Follow Setup aTV PlexConnect and Certs guide to setup aTV and load certs (click buttons to reveal mac ip and cert url)
+- Restart aTV to clear cache
+- Try Chosen Hijack on aTV
 
 Once complete you can close the installer window and
 use the menubar icon to control PlexConnect. You
