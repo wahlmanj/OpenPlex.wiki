@@ -71,8 +71,12 @@ check the log or quit the app by clicking the exit icon.
 - IOS View: Any IOS device cgi based view
 - List View: List cgi based view
 
-## Donate
+## About
 
 - Roadmap: PlexConnect Roadmap
 - Wiki: PlexConnect Wiki
 - Forum: PlexConnect Forum
+
+- Roadmap: OpenPlex Roadmap
+- Wiki: OpenPlex Wiki
+- Forum: OpenPlex Forum
