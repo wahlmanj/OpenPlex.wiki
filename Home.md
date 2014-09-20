@@ -75,10 +75,11 @@ check the log or quit the app by clicking the exit icon.
 
 ## About
 
-- Roadmap: PlexConnect Roadmap
-- Wiki: PlexConnect Wiki
-- Forum: PlexConnect Forum
-
+- OpenPlex
 - Roadmap: OpenPlex Roadmap
 - Wiki: OpenPlex Wiki
 - Forum: OpenPlex Forum
+- PlexConnect
+- Roadmap: PlexConnect Roadmap
+- Wiki: PlexConnect Wiki
+- Forum: PlexConnect Forum
