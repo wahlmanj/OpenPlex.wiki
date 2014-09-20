@@ -23,7 +23,7 @@ check the log or quit the app by clicking the exit icon.
 
 - Start: Start PlexConnect
 - Stop: Stop PlexConnect
-- Update: Update PlexConnect
+- Update: Updates chosen PlexConnect theme (github) to latest commit
 - Log: View PlexConnect Log
 - Exit: Exists OpenPlex
 
@@ -57,7 +57,7 @@ check the log or quit the app by clicking the exit icon.
 - Extras: Various extras 
 - Auto Update: Updates PlexConnect automatically if update is available on chosen GitHub (theme)
 - Custom Plist: Loads a Custom Plist for 10.6
-- Fix Plist: Reloads all plists if a error is present in /Library/LaunchDaemons
+- Airplay: Turns your mac into a airplay speaker and installs a plist to load it @boot (works on 10.10 also)
 - Plex Icon: Serves a custom Plex Icon to aTV and restarts PlexConnect
 - UAS: Installs Unsupported AppStore to current users PMS (if present)
 
