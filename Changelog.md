@@ -88,8 +88,8 @@
 
 **Openplex 0.2.6 Changelog**
 
-New code - install option required from welcome screen when using new app or expect errors. PlexConnect complete reinstall required via app.
-Bug fixes thanks to @hkmacs for discovering the bugs, again  
+- Install option required from welcome screen when using new app or expect errors. PlexConnect complete reinstall required via app.
+- Bug fixes thanks to @hkmacs for discovering the bugs, again  
 
 **Openplex 0.2.7 Changelog**
 
@@ -116,6 +116,8 @@ Bug fixes thanks to @hkmacs for discovering the bugs, again
  
 - Airplay (audio only) to your mac option added to advanced tab, it installs a plist also to load the airplay server on your mac during boot automatically. Tested on 10.9 & 10.10 
 
+**Openplex 0.3.1 Changelog**
+
 - Updated Gui from CyberGhost
 - New Tab Extras
 - PlexWeb button added
@@ -134,7 +136,6 @@ Bug fixes thanks to @hkmacs for discovering the bugs, again
 
 
  
-
 
 
 
