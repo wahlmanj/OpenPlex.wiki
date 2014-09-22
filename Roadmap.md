@@ -6,3 +6,4 @@
 * Add current IP address to a tab (realtime)
 * View PlexConnect Status in a tab (realtime)
 * Add additional extra buttons to advanced tab
+* Installed notifications via GUI or Notification center
