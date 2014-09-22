@@ -1,0 +1,146 @@
+## Changelog
+
+**0.1 thru 0.2.1**
+
+- Fixed stoffez github to use PIllow instead of PHP
+- Added Falco's github to app using Pillow
+- Minor Change in app by grouping all githubs in a single dopdown to avoid confusion 
+- fixed all pillow based Github's to finish installing without the endless loop progress bar 
+- new gui improvements with better drop down menu's 
+- 10.8 support (according to Xcode I only use 10.9.x so I cannot test)
+- new fanart backup and fanart loading options
+- new cert backup option
+- installation guide available after clicking the github icon to get all new app dependencies
+- added the autoupdate option
+- Delete current theme from the theme drop down menu
+- Cert options renamed to backup options
+- backup and load settings.cfg
+- Fanart renamed to extra options
+- PlexConnect Folder now opens the plexconnect folder
+- Auto update plist added to app to keep any github (theme) up to date for you by checking every 6 hours automatically for any changes
+- WebConnect now has three options:
+- default
+- ios
+- list
+- Minor installer window GUI changes
+- Backup and restore settings.cfg
+- Backup and restore atvsettings.cfg - thanks goto @baa for explaining how myplex and the settings tab are saved to make this possible.
+- Backup and restore certs
+- Backup and restore fanart cache
+- 10.6 support added
+- hfs+ case sensitive file system support added
+- Custom plist option - installs start, stop, startbash, stopbash to /usr/bin (10.6 custom plexconnect plists welcome)
+- Tooltips now provided for most dropdown menu's to explain each button
+- load custom icons only works for cyberghost84 theme currently
+- Optimizations to speed up some functions of the app
+- Minor app redesign - github icon now works with progress bar
+- command line tools added to a new 'pillow options' dropdown
+- 10.10 beta fully tested without xcode 6 beta using 10.10 command line tools (thanks to Gee Are)
+- Custom icons backup and restoration added to backup options dropdown menu
+- Designed installer.cgi for webconnect to install plexconnect from any webbrowser (only cyberghost's github can be cloned currently, thanks to Cyberghost for the minimal installer.cgi idea)
+- Merged app from 10.6-10.9 into a single app (10.10 still needs its own standalone app) 
+- Menubar added
+- Progress bar added
+- Fixed an error preventing plexconnect folder from being deleted after update has occurred.
+- no need to refresh log anymore when starting or stopping plexconnect
+- new update notification when manually updating plexconnect to inform if a update has occurred
+- cert/hijack icons should not hang anymore in rare cases when clicked on first run
+- installer view added to webconnect and has been updated to all theme and non theme github's
+- more installer.cgi additions such as PlexConnect folder deletion (more to come)
+- spinner linked to all themes, backup/restore all, and hijack/cert selections
+- aTV and PlexConnect guide updated to explain how to load certs using any hijack
+- OpenPlex guide updated 
+- installer.cgi updates:
+- delete current theme
+- git clone a new one from the list of githubs
+- restore all previous settings (or backup settings) *no need to sign into myplex anymore since the restoration does it for me as well as all my preferred settings in the plexconnect settings tab that I have chosen
+- start, stop, and status plexconnect
+- switch hijack and create certs
+- new menubar app released. New app redesign thanks to cyberghost84.
+- No Menubar app discontinued (not needed anymore since the menubar app has been introduced)
+
+**OpenPlex 0.2.2 changelog** Thanks to hkmacs for version numbers to be implemented
+
+- Beta app has been removed from the dropbox until it is complete (the stable app has been updated to include most functions of beta as well as improved code until beta is complete). 
+- New stable app available for download. Update the app's code by clicking the OpenPlex Icon or expect errors *note* This will delete your existing PlexConnect folder so you will need to backup and reinstall your desired theme (github) and complete the installation process again. (Very close to fixing this to avoid reinstallation of plexconnect during every update of the code, basically I just need to implement it into the app).
+- Fixed a major bug preventing proper updating and causing A LOT of errors between OpenPlex functions and WebConnect updating code. 
+- Be sure you are using app version 0.2.2 by checking the app by clicking "get info".
+- Added custom icon support for Stoffez, Falco953, brotuser (galaxy & plex), Cyberghost84 (plexgrey & plex) themes. 
+- Custom flow icons backup and restoration now available via WebConnect.
+- added utorrent option to WebConnect list view to open utorrent if accidentally closed or not set to auto start at boot.
+- Added option to "Start Plex Home Theater" to WebConnect so you can use your desired plex controller/app to control PHT from that point forward.
+- Added option to "Start Plex Media Server" to WebConnect
+- WebConnect list improved redesign 
+
+**Openplex 0.2.3 Changelog**
+- now stable 
+- new GUI 
+
+**Openplex 0.2.5 Changelog**
+
+- Beta app pushed to stable state
+- Theme switching implemented (removes need to delete plexconnect folder prior to choosing/switching theme)
+- Restart included in restore all (starts plexconnect when settings are restored)
+- Two step process to install plexconnect if certs/settings backed up - (choose/switch theme, restore all)
+- View current storeFront file that aTV uses to load apps (home screen)
+- Various bug fixes and optimizations
+- In app updates (updates to latest app)
+
+**Openplex 0.2.6 Changelog**
+
+New code - install option required from welcome screen when using new app or expect errors. PlexConnect complete reinstall required via app.
+Bug fixes thanks to @hkmacs for discovering the bugs, again  
+
+**Openplex 0.2.7 Changelog**
+
+- Updated GUI from CyberGhost84
+- Start, stop, restore/backup all and desired hijack now inform user if PlexConnect is running or not when button is selected
+- Improved code for updates & hijack generation to prevent possible errors
+- Bortuser theme removed (for now)
+- Unsupported App Store installer (channel) now included in advaced tab
+- fixed bug with start and stop quitting log
+- notification center enabled - now displays if plexconnect is running, certs, update status are present and if a theme is present
+- Remaning dialogs move to notifications center
+- Moved log to Advanced tab
+- re-added settings.cfg view option to advanced tab
+- added mac ip and cert URL to aTV setup guide
+- added additional notification center options to guide new users to install plexconnect
+
+**Openplex 0.2.8 Changelog**
+
+- New updated Gui from CyberGhost
+- update app function now updates the app, quits the app then opens the app automatically.
+- Fixed error in auto update. reinstall code (existing users), app and plist (auto update button)
+
+**Openplex 0.3 Changelog**
+ 
+- Airplay (audio only) to your mac option added to advanced tab, it installs a plist also to load the airplay server on your mac during boot automatically. Tested on 10.9 & 10.10 
+
+- Updated Gui from CyberGhost
+- New Tab Extras
+- PlexWeb button added
+- Set Log high
+- Set Log Normal
+- Pillow should be fixed to load terminal window
+- Cert generation should be fixed error found finally stop.bash and start.bash were causing the error in my forked plexconnect github  
+- Optimized app a bit during install (new users), update (existing users), themes (git clones)
+- WebConnect now works on macs using pms via wifi
+- Fixed pillow installer to use new brew URL
+- Fixed error in autoupdate option
+- WebConnect link errors fixed to goto plexweb URL via LAN or Wan
+- iOS 8 custom plex icon added (iMovie only tested)
+- hijack/cert generation optimized
+- 10.10 minor GUI updates
+
+
+ 
+
+
+
+
+
+
+
+
+
+
