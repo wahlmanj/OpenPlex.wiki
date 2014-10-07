@@ -134,9 +134,17 @@
 - hijack/cert generation optimized
 - 10.10 minor GUI updates
 
+**Openplex 0.3.2 Changelog**
 
+10.10 WebConnect Support
+iOS 5-7 & 8 custom icon options
+SSL URL fixed to inform user of proper URL
+
+**Openplex 0.3.3 Changelog**
+
+aTV WOL plist installer added to extras tab
+icon@720.png's added for aTV 3 users that switch to 720p aTV resolution (rare)
  
-
 
 
 
