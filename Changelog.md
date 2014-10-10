@@ -27,7 +27,7 @@
 - Backup and restore atvsettings.cfg - thanks goto @baa for explaining how myplex and the settings tab are saved to make this possible.
 - Backup and restore certs
 - Backup and restore fanart cache
-- 10.6 support added
+- 10.6 & 10.7 support added
 - hfs+ case sensitive file system support added
 - Custom plist option - installs start, stop, startbash, stopbash to /usr/bin (10.6 custom plexconnect plists welcome)
 - Tooltips now provided for most dropdown menu's to explain each button
@@ -59,8 +59,9 @@
 - new menubar app released. New app redesign thanks to cyberghost84.
 - No Menubar app discontinued (not needed anymore since the menubar app has been introduced)
 
-**OpenPlex 0.2.2 changelog** Thanks to hkmacs for version numbers to be implemented
+**OpenPlex 0.2.2 changelog**
 
+- Thanks to hkmacs for version numbers to be implemented for easy version tracking
 - Beta app has been removed from the dropbox until it is complete (the stable app has been updated to include most functions of beta as well as improved code until beta is complete). 
 - New stable app available for download. Update the app's code by clicking the OpenPlex Icon or expect errors *note* This will delete your existing PlexConnect folder so you will need to backup and reinstall your desired theme (github) and complete the installation process again. (Very close to fixing this to avoid reinstallation of plexconnect during every update of the code, basically I just need to implement it into the app).
 - Fixed a major bug preventing proper updating and causing A LOT of errors between OpenPlex functions and WebConnect updating code. 
@@ -88,7 +89,7 @@
 
 **Openplex 0.2.6 Changelog**
 
-- Install option required from welcome screen when using new app or expect errors. PlexConnect complete reinstall required via app.
+- Install option (required) added to welcome screen when using new app. PlexConnect complete reinstall required via app.
 - Bug fixes thanks to @hkmacs for discovering the bugs, again  
 
 **Openplex 0.2.7 Changelog**
@@ -100,7 +101,7 @@
 - Unsupported App Store installer (channel) now included in advaced tab
 - fixed bug with start and stop quitting log
 - notification center enabled - now displays if plexconnect is running, certs, update status are present and if a theme is present
-- Remaning dialogs move to notifications center
+- Remaning dialogs moved to notifications center
 - Moved log to Advanced tab
 - re-added settings.cfg view option to advanced tab
 - added mac ip and cert URL to aTV setup guide
@@ -108,7 +109,8 @@
 
 **Openplex 0.2.8 Changelog**
 
-- New updated Gui from CyberGhost
+- All in one app for OSX 10.6-10.10
+- New redesigned GUI from CyberGhost
 - update app function now updates the app, quits the app then opens the app automatically.
 - Fixed error in auto update. reinstall code (existing users), app and plist (auto update button)
 
