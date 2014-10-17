@@ -147,12 +147,7 @@
 - aTV WOL plist installer added to extras tab
 - icon@720.png's added for aTV 3 users that switch to 720p aTV resolution (rare)
 - Optimized theme switching and fixed a bug preventing users a proper clean shutdown of PlexConnect prior to git cloning desired theme
- 
 
-
-
-
-
-
-
-
+**Openplex 0.3.4 Changelog**
+- Wahlman.j theme updated to pillow and 0.4
+- Added a delay to prevent atvsettings.cfg & PlexConnect.log from not being deleted properly during a theme switch
