@@ -151,3 +151,5 @@
 **Openplex 0.3.4 Changelog**
 - Wahlman.j theme updated to pillow and 0.4
 - Added a delay to prevent atvsettings.cfg & PlexConnect.log from not being deleted properly during a theme switch
+- New icon logo from cyberghost84 implemented
+- added a delay to backup all to wait for a clean shutdown so a proper atvsettings.cfg is backed up
