@@ -153,3 +153,5 @@
 - Added a delay to prevent atvsettings.cfg & PlexConnect.log from not being deleted properly during a theme switch
 - New icon logo from cyberghost84 implemented
 - added a delay to backup all to wait for a clean shutdown so a proper atvsettings.cfg is backed up
+- removed iOS 8 iMovie fix since it's no longer required
+- added mute boot button to remove the OSX boot startup sound
