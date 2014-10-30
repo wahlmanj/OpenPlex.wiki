@@ -149,9 +149,11 @@
 - Optimized theme switching and fixed a bug preventing users a proper clean shutdown of PlexConnect prior to git cloning desired theme
 
 **Openplex 0.3.4 Changelog**
-- Wahlman.j theme updated to pillow and 0.4
+- Wahlman.j theme removed (all options available in cyberghost84's theme)
 - Added a delay to prevent atvsettings.cfg & PlexConnect.log from not being deleted properly during a theme switch
 - New icon logo from cyberghost84 implemented
 - added a delay to backup all to wait for a clean shutdown so a proper atvsettings.cfg is backed up
 - removed iOS 8 iMovie fix since it's no longer required
 - added mute boot button to remove the OSX boot startup sound
+- list.cgi and installer.cgi updated for WebConnect
+- optimized app and multiple GitHub's to increase app speed and save storage space
