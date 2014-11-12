@@ -157,3 +157,6 @@
 - added mute boot button to remove the OSX boot startup sound
 - list.cgi and installer.cgi updated for WebConnect
 - optimized app and multiple GitHub's to increase app speed and save storage space
+- New Gui by cyberghost84
+- Removed update (existing users)
+- Started design on openplex.cgi view for webconnect
