@@ -160,3 +160,4 @@
 - New Gui by cyberghost84
 - Removed update (existing users)
 - Started design on openplex.cgi view for webconnect
+- WebConnect cgi created for multiple cgi views.
