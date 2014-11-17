@@ -156,10 +156,19 @@
 - removed iOS 8 iMovie fix since it's no longer required
 - added mute boot button to remove the OSX boot startup sound
 - list.cgi and installer.cgi updated for WebConnect
-- optimized app and multiple GitHub's to increase app speed and save storage space
+- Cyberghost84 & Wahlmanj optimized app and multiple GitHub's to increase app speed and save storage space
 - New Gui by cyberghost84
 - Removed update (existing users)
 - Started design on openplex.cgi view for webconnect
 - WebConnect cgi created for multiple cgi views
-- Install app button removed and integrated into theme buttons
-- Cert/hijack warning now displays OpenPlex icon 
+ 
+
+**Openplex 0.3.5 Changelog**
+- New GUI by cyberghost84
+- Install Button Removed
+- Install app button removed and integrated into theme buttons and installs git if not present
+- Cert/hijack warning now displays OpenPlex icon
+- Instructions moved to settings tab
+- Multiple tabs updated for a much cleaner look
+- PlexConnect wiki/roadmap/fourm removed from about tab
+- WebConnect Update views button added 
