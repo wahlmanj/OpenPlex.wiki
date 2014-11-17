@@ -160,4 +160,6 @@
 - New Gui by cyberghost84
 - Removed update (existing users)
 - Started design on openplex.cgi view for webconnect
-- WebConnect cgi created for multiple cgi views.
+- WebConnect cgi created for multiple cgi views
+- Install app button removed and integrated into theme buttons
+- Cert/hijack warning now displays OpenPlex icon 
