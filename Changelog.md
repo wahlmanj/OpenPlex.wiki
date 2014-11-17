@@ -165,10 +165,9 @@
 
 **Openplex 0.3.5 Changelog**
 - New GUI by cyberghost84
-- Install Button Removed
 - Install app button removed and integrated into theme buttons and installs git if not present
-- Cert/hijack warning now displays OpenPlex icon
-- Instructions moved to settings tab
+- Cert/hijack warning now displays OpenPlex icon as well as other buttons (to many to list)
+- App instructions moved to settings tab & instruction window removed
 - Multiple tabs updated for a much cleaner look
 - PlexConnect wiki/roadmap/fourm removed from about tab
 - WebConnect Update views button added 
