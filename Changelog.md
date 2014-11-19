@@ -170,4 +170,5 @@
 - App instructions moved to settings tab & instruction window removed
 - Multiple tabs updated for a much cleaner look
 - PlexConnect wiki/roadmap/fourm removed from about tab
-- WebConnect Update views button added 
+- WebConnect Update views button added
+- OpenPlex icon now populates correctly for notification center
