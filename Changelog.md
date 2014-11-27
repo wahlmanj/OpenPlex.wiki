@@ -173,5 +173,5 @@
 - WebConnect Update views button added
 - OpenPlex icon now populates correctly for notification center
 - Added more error checking in case user kills app before macro completes
-- Added cert auto loading option (idea thanks to @unsoluble)
+- Added cert auto loading option for faster theme switching (idea thanks to @unsoluble)
 - Big bug fixed not allowing theme buttons to work (thanks goto @pommybloke for allowing me to debug on his mac)
