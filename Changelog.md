@@ -178,6 +178,6 @@
 - Added hijack auto loading
 - Added Auto loader and basic loader to extras tab
 
-**Openplex 0.3.5 Changelog**
+**Openplex 0.3.6 Changelog**
 - Added Preview button to each Theme by CyberGhost
 - Minor GUI changes by CyberGhost
