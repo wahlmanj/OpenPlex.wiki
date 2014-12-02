@@ -181,3 +181,4 @@
 **Openplex 0.3.6 Changelog**
 - Added Preview button to each Theme by CyberGhost
 - Minor GUI changes by CyberGhost
+- Added PlexIcon Upload Instructions
