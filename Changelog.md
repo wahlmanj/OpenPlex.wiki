@@ -182,3 +182,5 @@
 - Added Preview button to each Theme by CyberGhost
 - Minor GUI changes by CyberGhost
 - Added PlexIcon Upload Instructions
+- Fixed fanart folder removal during git pull
+- Fixed lower case "s" typo in Settings.cfg during cert generation renaming Settings.cfg incorrectly
