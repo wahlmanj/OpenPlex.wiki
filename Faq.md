@@ -1,6 +1,6 @@
 ## Frequently asked questions:
 
-* Pillow won't install or fanart doesn't work: This is a known bug that happens occasionally to some users. Unfortunately I did not write the pillow installer script. You have two options A. Post for assistance and wait until someone debug's the issue B. Reinstall your entire Mac OS. We wish we could give you a better solution but outside of the reinstalling of OS X we have yet to see a solution to this known bug. Hopefully it can resolved in the near future.
+* Pillow or it's dependencies won't install properly (fanart doesn't work): This is a known bug that happens occasionally to some users. Unfortunately I did not write the pillow installer script. You have two options A. Post for assistance and wait until someone debug's the issue B. Reinstall your entire Mac OS. We wish we could give you a better solution but outside of the reinstalling of OS X we have yet to see a solution to this known bug. Hopefully it can resolved in the near future.
 
 * How do I load certs to my aTV: Follow the aTV guide provided in the Hijack Tab. The Cert URL is the easiest way (without http prefix) to load the cert onto your aTV. It should take seconds to load the cert on your aTV. If you are still running into problems ensure your aTV is running iOS 5 or higher and your mac OS partition is not corrupt. If your OS is corrupt try a different machine (if possible) or reinstall your OS if you do not wish to spend hours debugging the issue.
 
