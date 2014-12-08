@@ -162,7 +162,6 @@
 - Started design on openplex.cgi view for webconnect
 - WebConnect cgi created for multiple cgi views
  
-
 **Openplex 0.3.5 Changelog**
 - New GUI by cyberghost84
 - Install app button removed and integrated into theme buttons and installs git if not present
@@ -184,3 +183,5 @@
 - Added PlexIcon Upload Instructions
 - Fixed fanart folder removal during git pull
 - Fixed lower case "s" typo in Settings.cfg during cert generation renaming Settings.cfg incorrectly
+- Customized old update icon into a better looking up arrow to avoid confusion
+- Changed PlexIcon instructions to reflect more steps to avoid confusion
