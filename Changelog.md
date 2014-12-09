@@ -187,3 +187,5 @@
 - Changed PlexIcon instructions to reflect more steps to avoid confusion
 - Added more support for 10.6-10.7 
 - Split app into two apps for 10.6-10.7 & 10.8-10.10 due to Notification Center issues on 10.6-10.7
+- Improved notifications for manual updates
+- Improved notifications for automatic hijacking 
