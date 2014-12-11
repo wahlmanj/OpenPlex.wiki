@@ -190,3 +190,4 @@
 - Improved notifications for manual updates
 - Improved notifications for automatic hijacking 
 - Improved in-app updater function
+- Fixed a loop in the code causing the /usr/local/git/OP folder to be created without permission
