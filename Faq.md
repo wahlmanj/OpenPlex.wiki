@@ -1,6 +1,6 @@
 ## Frequently asked questions:
 
-*The progress bar for installing a theme won't stop after waiting a long time: There was an error in a previous app causing the folder /usr/local/git/OP to be cerated without permission. If you notice this error simply delete the OP folder only and pick a new theme.
+* The progress bar for installing a theme won't stop after waiting a long time: There was an error in a previous app causing the folder /usr/local/git/OP to be cerated without permission. If you notice this error simply delete the OP folder only and pick a new theme.
 
 * Pillow or it's dependencies won't install properly (fanart doesn't work): This is a known bug that happens occasionally to some users. Unfortunately I did not write the pillow installer script. You have two options 1. Post for assistance and wait until someone debug's the issue or 2. Reinstall your entire Mac OS. We wish we could give you a better solution but outside of the reinstalling of OS X we have yet to see a solution to this known bug. Hopefully it can resolved in the near future.
 
