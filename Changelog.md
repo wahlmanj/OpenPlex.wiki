@@ -188,7 +188,10 @@
 - Added more support for 10.6-10.7 
 - Split app into two apps for 10.6-10.7 & 10.8-10.10 due to Notification Center issues on 10.6-10.7
 - Improved notifications for manual updates
-- Improved notifications for automatic hijacking 
+- Improved notifications for automatic hijacking
 - Improved in-app updater function
 - Fixed a loop in the code causing the /usr/local/git/OP folder to be created without permission
-- Fixed Restoreall button to load ATVSettings.cfg since PlexConnect now saves it upon shutdown 
+- Fixed Restoreall button to load ATVSettings.cfg since PlexConnect now saves it upon shutdown
+- Varios code fixes for sudoers & ATVSettings.cfg during theme installation(s)
+- New updater app GUI designed by CyberGhost84 & app code designed by Wahlmanj
+- New installer app GUI by designed CyberGhost84 & app code designed by Wahlmanj
