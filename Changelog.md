@@ -195,3 +195,7 @@
 - Varios code fixes for sudoers & ATVSettings.cfg during theme installation(s)
 - New updater app GUI designed by CyberGhost84 & app code designed by Wahlmanj
 - New installer app GUI by designed CyberGhost84 & app code designed by Wahlmanj
+- Improved Cert generation on theme and hijack buttons
+- Improved error checking if user forced quit app or encountered error
+- Improved uninstall button to remove new scripts and restore sudoers to default
+- Improved all install theme buttons to include auto certs loading & hijacking if a new user or not 
