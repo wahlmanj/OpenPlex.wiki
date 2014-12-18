@@ -202,3 +202,4 @@
 **Openplex 0.4 Changelog**
 - Dark Mode added
 - Menubar animation speed improved 
+- Dark Mode installer and quick switch added
