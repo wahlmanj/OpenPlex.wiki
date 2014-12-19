@@ -203,3 +203,4 @@
 - Dark Mode added
 - Menubar animation speed improved 
 - Dark Mode installer and quick switch added
+- OS X version detection now updates app automatically without requiring user to choose OS.
