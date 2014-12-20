@@ -207,3 +207,4 @@
 - Improved new user theme installation time
 - Updated git from 2.0.1 to 2.1.1
 - Added theme and PIL / Pillow error checking
+- Updated OpenPlex updater added to WebConnect list & installer views
