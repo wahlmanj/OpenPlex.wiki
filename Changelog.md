@@ -201,6 +201,9 @@
 
 **Openplex 0.4 Changelog**
 - Dark Mode added
-- Menubar animation speed improved 
-- Dark Mode script removed hotkey used instead and dark mode quick switch added without breaking the dark mode function built into OS X Yosemite using the old script
+- Improved Menubar animation speed
+- Old Dark Mode script removed and replaced with hotkey to prevent breaking the dark mode function built into OS X Yosemite
 - OS X version detection now updates app automatically without requiring user to choose OS
+- Improved new user theme installation time
+- Updated git from 2.0.1 to 2.1.1
+- Added theme and PIL / Pillow error checking
