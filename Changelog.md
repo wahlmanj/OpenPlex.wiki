@@ -205,6 +205,9 @@
 - Old Dark Mode script removed and replaced with hotkey to prevent breaking the dark mode function built into OS X Yosemite
 - OS X version detection now updates app automatically without requiring user to choose OS
 - Improved new user theme installation time
-- Updated git from 2.0.1 to 2.1.1
+- Updated git from 2.0.1 to 2.2.1 to 
+- Added auto fix for "git crit" security bug to fix /etc/paths to use correct git
 - Added theme and PIL / Pillow error checking
 - Updated OpenPlex updater added to WebConnect list & installer views
+- Added ATVSettings.cfg backup/restore/delete
+- Added option to re-enable manual updates if auto update plist was installed
