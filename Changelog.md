@@ -211,5 +211,16 @@
 - Updated OpenPlex updater added to WebConnect list & installer views
 - Added ATVSettings.cfg backup/restore/delete
 - Added option to re-enable manual updates if auto update plist was installed
-- Improved custom icon upload instructions
+- Improved custom icon upload instructions to include warnings for iOS 5-7 and to inform user to reboot aTV to load remain storeFront icons (apps)
 - Fixed the update bug plaguing manual and auto updates for the app and WebConnect
+- Improved cert generation to be even faster it is definitely noticeable 
+- git clone scripts completely redone for better notifications and increased efficiency and better notifications
+- git crit script improved to check if already installed if a new user or had already installed the patch - updater scripts for app and themes improved for web connect use
+- Multiple scripts improved from my PlexConnect github for WebConnect and Cert/Hijack generation 
+- Error checking improved immensely  
+- Improved notification center and display dialogs for all OS X clients
+- Cert/hijack generation code improved to ensure proper hijack has taken place
+- Completely went thru the entire code and ruled out as many bugs as possible
+- Improved all menubar buttons code to display proper errors and statuses
+- Fixed WebConnect to ensure complete control of OS X for app free installations and PlexConnect management using any web based client device
+- Improved pillow script to install Home-brew without checking if installed prior (PIL/Pillow script now just warns user if home-brew is already installed)
