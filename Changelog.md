@@ -211,4 +211,5 @@
 - Updated OpenPlex updater added to WebConnect list & installer views
 - Added ATVSettings.cfg backup/restore/delete
 - Added option to re-enable manual updates if auto update plist was installed
-- Improved custom icon upload instructions 
+- Improved custom icon upload instructions
+- Fixed the update bug plaguing manual and auto updates for the app and WebConnect
