@@ -224,3 +224,4 @@
 - Improved all menubar buttons code to display proper errors and statuses
 - Fixed WebConnect to ensure complete control of OS X for app free installations and PlexConnect management using any web based client device
 - Improved pillow script to install Home-brew without checking if installed prior (PIL/Pillow script now just warns user if home-brew is already installed)
+- Improved installer app to auto detect OS X OS X version
