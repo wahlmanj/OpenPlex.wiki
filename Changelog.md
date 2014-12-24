@@ -225,3 +225,4 @@
 - Fixed WebConnect to ensure complete control of OS X for app free installations and PlexConnect management using any web based client device
 - Improved pillow script to install Home-brew without checking if installed prior (PIL/Pillow script now just warns user if home-brew is already installed)
 - Improved installer app to auto detect current OS X version and start OpenPlex and close itself after OpenPlex is installed
+- Improved update notifications to tell user what commit they are running for OpenPlex and PlexConnect
