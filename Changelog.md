@@ -227,4 +227,4 @@
 - Improved installer app to auto detect current OS X version and start OpenPlex and close itself after OpenPlex is installed
 - Improved update notifications to tell user what commit they are running for OpenPlex and PlexConnect
 - PlexConnect.bash fixed for 10.6
-- Python 2.7.9 now installed for new users.
+- Python 2.7.9 now installed for new users
