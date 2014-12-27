@@ -236,6 +236,5 @@
 - Replaced theme previews with HD videos hosted on youtube
 - Added firewall window & cert video tutorial
 - Properly codesigned python 2.7.9 to allow firewall pass thru and proper pillow installation
-- Fixed installer app to properly install python 2.7.9 in /Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app
+- Fixed installer app to properly install python 2.7.9 in /Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app and /System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app to allow symbolic links to work right for pillow and other OS X required dependencies
 - Improved multiple notifications
-
