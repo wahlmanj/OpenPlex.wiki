@@ -229,3 +229,13 @@
 - 10.8 app switched to 10.6-10.7 app due to compatibility issues with Notification Center
 - PlexConnect.bash fixed for 10.6
 - Python 2.7.9 now installed for new users
+- Removed python and git installation from app and moved to installer app.
+- Improved airplay icon and hijack instructions
+- New aTV remote and instructions added to aTV setup guide by CyberGhost84
+- Added cert video to aTV setup guide
+- Replaced theme previews with HD videos hosted on youtube
+- Added firewall window & cert video tutorial
+- Properly codesigned python 2.7.9 to allow firewall pass thru and proper pillow installation
+- Fixed installer app to properly install python 2.7.9 in /Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app
+- Improved multiple notifications
+
