@@ -238,3 +238,9 @@
 - Properly codesigned python 2.7.9 to allow firewall pass thru and proper pillow installation
 - Fixed installer app to properly install python 2.7.9 in /Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app and /System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app to allow symbolic links to work right for pillow and other OS X required dependencies
 - Improved multiple notifications
+- Added git reset option to rollback PlexConnect versions (commits)
+- Fix PlexWeb to work locally
+- Added option to view backup folder for easy access
+- Improved aTV setup guide
+- New GUI from Cyberghost84 new Plex Icon tab/removed About tab
+- Added additional PlexConnect icon for upload as option
