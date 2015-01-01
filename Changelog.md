@@ -244,3 +244,7 @@
 - Improved aTV setup guide
 - New GUI from Cyberghost84 new Plex Icon tab/removed About tab
 - Added additional PlexConnect icon for upload as option
+- New Video tutorial
+- Improved cert generation
+- Added auto cert/hijack loader when certs are manually loaded
+- Added minor PIL / Pillow error fixing only will work in very rare cases
