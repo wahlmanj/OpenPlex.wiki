@@ -250,9 +250,9 @@
 - Added minor PIL / Pillow error fixing only will work in very rare cases
 
 **Openplex 0.4.1 Changelog**
-- Brand new Panel free app to provide better not* center visibility on 10.9-10.10. 10.8 has issues with not* center so we used the 10.6-10.8 app instead
-- Proper dark mode icon has been implemented for 10.10.x
-- Add was made to appear in for over other windows by default
+- Brand new Panel free app to provide better notification center visibility on 10.9-10.10. OS X 10.8.x has issues with noticification center so we used the 10.6-10.8 app instead
+- Proper fully functional dark mode icon has been implemented for 10.10.x
+- Add was made to appear over other windows by default for better visibility and to simplify user interface
 - New hidden updater function built-in
 - Redesigned the application code almost entirely to make it easier to work with
 - Fixed WebConnect to work again by modifying its folder permissions
@@ -265,5 +265,5 @@
 - Finally got OS X 10.6.x to update to 2.7.9 Systemwide python and have working pillow (again thanks to @iBaa)
 - Fixed WebConnects in app updater to use new path(s) and git clones and other features
 - Removed all delays from the app to increase response time but may this may hinder notification center will have to see how the app pans out in the next few days
-- Improved error checking a bit and improved in app updater code
-
+- Improved error checking a bit and improved in app updater code to function with less code
+- Initial installation of the app will seem like a very long process but this is due to the two githubs being merged together, it should be a one time thing unless the git becomes corrupt somehow
