@@ -248,3 +248,22 @@
 - Improved cert generation
 - Added auto cert/hijack loader when certs are manually loaded
 - Added minor PIL / Pillow error fixing only will work in very rare cases
+
+**Openplex 0.4.1 Changelog**
+- Brand new Panel free app to provide better not* center visibility on 10.9-10.10. 10.8 has issues with not* center so we used the 10.6-10.8 app instead
+- Proper dark mode icon has been implemented for 10.10.x
+- Add was made to appear in for over other windows by default
+- New hidden updater function built-in
+- Redesigned the application code almost entirely to make it easier to work with
+- Fixed WebConnect to work again by modifying its folder permissions
+- Fixed a lot of bugs breaking the app from even working if a new user that never used the app prior such as launchctl errors and permission issues
+- Merged main application code into the app's github to allow the app to function much faster
+- onlytemp folder is now extinct and OpenPlex has been move to ~/Library/Application Support
+- Faster app updates, git clones, WebConnect views
+- Created a better symbolic 2.7.9 systemwide python link to save 140mb-170mb of data for everyone thanks to @iBaa for the help with working with us to get that right
+- Started testing on Virtualized environments 10.6-10.9 thanks to @ (I forgot I will add later, fish tank app guy) :)
+- Finally got OS X 10.6.x to update to 2.7.9 Systemwide python and have working pillow (again thanks to @iBaa)
+- Fixed WebConnects in app updater to use new path(s) and git clones and other features
+- Removed all delays from the app to increase response time but may this may hinder notification center will have to see how the app pans out in the next few days
+- Improved error checking a bit and improved in app updater code
+
