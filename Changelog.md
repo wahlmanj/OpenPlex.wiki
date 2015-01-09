@@ -261,7 +261,7 @@
 - onlytemp folder is now extinct and OpenPlex has been move to ~/Library/Application Support
 - Faster app updates, git clones, WebConnect views
 - Created a better symbolic 2.7.9 systemwide python link to save 140mb-170mb of data for everyone thanks to @iBaa for the help with working with us to get that right
-- Started testing on Virtualized environments 10.6-10.9 thanks to @ (I forgot I will add later, fish tank app guy) :)
+- Started testing on Virtualized environments 10.6-10.9 thanks to @flipman6 :)
 - Finally got OS X 10.6.x to update to 2.7.9 Systemwide python and have working pillow (again thanks to @iBaa)
 - Fixed WebConnects in app updater to use new path(s) and git clones and other features
 - Removed all delays from the app to increase response time but may this may hinder notification center will have to see how the app pans out in the next few days
