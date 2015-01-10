@@ -267,7 +267,7 @@
 - Removed all delays from the app to increase response time but may this may hinder notification center will have to see how the app pans out in the next few days
 - Improved error checking a bit and improved in app updater code to function with less code
 - Initial installation of the app will seem like a very long process but this is due to the two githubs being merged together, it should be a one time thing unless the git becomes corrupt somehow
-- DarkMode natively fix thanks again to @flipman6
+- DarkMode natively fixed thanks again to @flipman6 for his pro Obj-C skills
 - PlexConnect and OpenPlex folder git corruption detection added
 - Improved PlexConnect and OpenPlex updater
 - Fix ARC issues with Xcode to bring back 10.6.x support by removing weak references
