@@ -6,5 +6,4 @@
 * View PlexConnect Status in a tab (realtime) *lights for different modes*
 * Progressbars that fill up instead of intermediate
 * Move backup folder
-* create a PlexConnect folder icon
 
