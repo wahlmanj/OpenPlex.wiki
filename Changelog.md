@@ -271,3 +271,12 @@
 - PlexConnect and OpenPlex folder git corruption detection added
 - Improved PlexConnect and OpenPlex updater
 - Fix ARC issues with Xcode to bring back 10.6.x support by removing weak references
+
+**Openplex 0.4.2 Changelog**
+- New Gui by CyberGhost84
+- Added Custom folder icons
+- Improved WebConnect error checking
+- Improved all buttons to use textured style
+- Improved pillow error checking to link to proper python
+- Improved all auto loaders to use easy on/off buttons
+- Added Settings.cfg loader & MyPlex loader
