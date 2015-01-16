@@ -280,3 +280,6 @@
 - Improved pillow error checking to link to proper python
 - Improved all auto loaders to use easy on/off buttons
 - Added Settings.cfg loader & MyPlex loader
+- Fix in app updater for 10.6-10.9
+- Add WebConnect support for 10.6 & 10.7
+- Fix PlexConnect.bash to support 10.6 (again until python issue is resolved)
