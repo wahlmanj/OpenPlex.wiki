@@ -1,5 +1,5 @@
 **Main improvement ideas**
-* App update available notifications in settings tab (text notification above)
+* App update (Fix UNIX Code)
 * View PlexConnect Status in settings tab (lights for different modes grey for running green for not running)
 * On/Off button detection at window launch for setup & extras tab buttons (similar to darkMode button)
 * Progress bar(s) with current step such as Installing iBaa theme // iBaa theme installed // auto loading certs and hijack for iMovie (if enabled) // auto loading MyPlex (if enabled) // auto loading Settings.cfg (if enabled) // PlexConnect is running
