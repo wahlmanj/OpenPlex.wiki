@@ -7,7 +7,6 @@
 
 **Minor improvement ideas**
 * Move main installation to installer app with progress bar with current step such as Installing Python 2.7.9 System Wide // Installing Git 2.2.1 // Installing OpenPlex (git cloning) with download percent per item
-* Disable dark mode Button on lower OS X versions
 * Fix system wide python on 10.6 so PlexConnect.bash doesn't need to use export PATH
 * Better pillow error checking // automatic error fixing
 
