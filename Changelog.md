@@ -273,7 +273,7 @@
 - Fix ARC issues with Xcode to bring back 10.6.x support by removing weak references
 
 **Openplex 0.4.2 Changelog**
-- New Gui by CyberGhost84
+- New Gui - CyberGhost84
 - Added Custom folder icons
 - Improved WebConnect error checking
 - Improved all buttons to use textured style
@@ -283,7 +283,9 @@
 - Fix in app updater for 10.6-10.9
 - Add WebConnect support for 10.6 & 10.7
 - Fix PlexConnect.bash to support 10.6 (again until python issue is resolved)
+- Added Flipman6 as app Contributor
 - Disable darkMode button on OS X versions below 10.10 - Flipman6
 - Disable update app button when updates are unavailable - Flipman6
-- Allow app to be closed when clicked or brought to front when not key - Flipman6
-- Improve update code to install updates and fix permissions during update
+- Allow app to be hidden when menubar icon clicked or brought to front when not key window - Flipman6
+- Add Ip address's in aTV setup guide - Flipman 6
+- Improve update code to install updates and fix permissions during updates
