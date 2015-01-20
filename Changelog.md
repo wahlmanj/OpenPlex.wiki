@@ -283,3 +283,7 @@
 - Fix in app updater for 10.6-10.9
 - Add WebConnect support for 10.6 & 10.7
 - Fix PlexConnect.bash to support 10.6 (again until python issue is resolved)
+- Disable darkMode button on OS X versions below 10.10 - Flipman6
+- Disable update app button when updates are unavailable - Flipman6
+- Allow app to be closed when clicked or brought to front when not key - Flipman6
+- Improve update code to install updates and fix permissions during update
