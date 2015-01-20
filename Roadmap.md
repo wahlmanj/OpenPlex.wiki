@@ -11,5 +11,5 @@
 * Better pillow error checking // automatic error fixing
 
 **Other ideas** 
-* Switch between advanced and basic views (Welcome splash screen prior to app with basic or advanced)
+* Switch between advanced and basic views
 * Move backup folder (Documents or Application Support?)
