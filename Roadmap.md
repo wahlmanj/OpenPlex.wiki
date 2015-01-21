@@ -1,6 +1,7 @@
 **OpenPlex app improvements**
 
 * Refresh update app button on item clicked
+* MyPlex auto loading while preserving old ATVSettings.cfg (if possible)
 * Progress bar(s) with current installation step and download receiving percentage such as Installing iBaa theme... then just text displaying the following for example - iBaa's theme has been installed... // Trailers certs loaded, hijacking Trailers... (if enabled) // 
 MyPlex loaded... (if enabled) // Settings.cfg loaded... (if enabled) // PlexConnect is running... or not
 * Embedded flash player for App, DNS & Cert url demos
