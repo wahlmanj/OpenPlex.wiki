@@ -294,3 +294,8 @@
 - Move OpenPlex folder installation to Openplex-installer.app
 - Improved update code to install updates and fix permissions during updates
 - Improved in updater.app for use on 10.6-10.8 to prevent errors with updates
+- Improved in-app updater to work in intervals (ever hour) and check for new updates on menubar click - Flipman6
+- Improved auto myplex to load myplex credentials from backed up ATVSettings.cfg without altering backed up ATVSettings.cfg
+- Fixed PlexConnect auto updates to work on 10.6-10.8
+- Fixed on/off buttons to work on all versions of OS X from 10.6-10.10.x with proper enabled or disabled detection (realtime) -Flipman6
+- Added Flipman6 to temporary GUI and pushed temporary GUI to test all new app functions
