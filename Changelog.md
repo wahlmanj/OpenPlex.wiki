@@ -292,4 +292,5 @@
 - Add automatic detection for login item, auto plexconnect updates, auto myplex, auto Settings.cfg, auto Hijack/Certs - Flipman6
 - Fix updater.app to allow PlexConnect proper status detection
 - Move OpenPlex folder installation to Openplex-installer.app
-- Improve update code to install updates and fix permissions during updates
+- Improved update code to install updates and fix permissions during updates
+- Improved in updater.app for use on 10.6-10.8 to prevent errors with updates
