@@ -287,5 +287,9 @@
 - Disable darkMode button on OS X versions below 10.10 - Flipman6
 - Disable update app button when updates are unavailable - Flipman6
 - Allow app to be hidden when menubar icon clicked or brought to front when not key window - Flipman6
-- Add Ip address's in aTV setup guide - Flipman 6
+- Add Ip address's in aTV setup guide - Flipman6
+- Add status light for PlexConnect detection (green for running red for not) - Flipman6
+- Add automatic detection for login item, auto plexconnect updates, auto myplex, auto Settings.cfg, auto Hijack/Certs - Flipman6
+- Fix updater to allow PlexConnect proper status detection
+- Move OpenPlex folder installation to Openplex-installer.app
 - Improve update code to install updates and fix permissions during updates
