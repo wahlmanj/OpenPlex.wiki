@@ -8,7 +8,7 @@ MyPlex loaded... (if enabled) // Settings.cfg loaded... (if enabled) // PlexConn
 
 **OpenPlex-Installer app improvements**
 * Move main installation for OpenPlex git clone to installer app with progress bar with current receiving percentage then just text displaying the following - Installing Python 2.7.9 System Wide // Installing Git 2.2.1 // Installing OpenPlex... // OpenPlex successfully installed, click icon located in your menubar...
-* Add error checking to remove OP and OpenPlex generated folders for theme use to prevent errors
+* Add error checking to remove OP and OpenPlex generated folders and main OpenPlex folder for theme use to prevent errors if reinstallation required.
 
 **Other fixes/ideas**
 * Fix system wide python on 10.6 so PlexConnect.bash doesn't need to use export PATH (If it can be resolved)
