@@ -1,6 +1,5 @@
 **OpenPlex app improvements**
 
-* Fix auto update plists failing to install without finder open on 10.6-10.8
 * Progress bar(s) or text with current installation step and download receiving github percentage such as Installing iBaa theme... then just text displaying the following for example - iBaa's theme has been installed... // Trailers certs loaded, hijacking Trailers... (if enabled) // 
 MyPlex loaded... (if enabled) // Settings.cfg loaded... (if enabled) // PlexConnect is running... or not
 
