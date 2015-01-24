@@ -299,3 +299,5 @@
 - Fixed PlexConnect auto updates to work on 10.6-10.8
 - Fixed on/off buttons to work on all versions of OS X from 10.6-10.10.x with proper enabled or disabled detection (realtime) -Flipman6
 - Added Flipman6 to temporary GUI and pushed temporary GUI to test all new app functions
+- Fixed continuos log errors on 10.6-10.9 from new PlexConnect status light
+- Removed update check on click to prevent slow app response time during initial click or subsequent clicks (reverted to just initial windowdidload & hour check intervals for updates to improve app stability)
