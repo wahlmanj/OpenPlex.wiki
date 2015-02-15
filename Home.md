@@ -2,9 +2,9 @@
 
 - Click ok to install Python 2.7.9 SystemWide (patched for your firewall if needed), Git 2.2.1 that patched the "Git Crit" bug, Git Clone OpenPlex files (300mb give or take) to ~/Library/Application\ Support/OpenPlex, and install the app into the menubar and /Applications
 
-Once complete you can quit the installer app, delete it and click the menubar icon to control PlexConnect from that point forward
+- Once complete you can quit the installer app, delete it and click the menubar icon to control PlexConnect from that point forward
 
-* BE PATIENT WHEN CHOOSING OPTIONS. WAIT FOR PROGRESS BAR/SPINNER TO DISAPPEAR BEFORE MOVING ON TO NEXT STEP!
+- BE PATIENT WHEN CHOOSING OPTIONS. WAIT FOR PROGRESS BAR/SPINNER TO DISAPPEAR BEFORE MOVING ON TO NEXT STEP!
 
 - Choose a theme (GitHub)
 - Install CLT then Pillow (only required once)      
