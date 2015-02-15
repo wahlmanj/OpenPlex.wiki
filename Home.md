@@ -1,23 +1,20 @@
-## OpenPlex button explanations in detail:
+## OpenPlex-installer app and main app instructions:
 
-- Click install to install the app code (PlexConnect folder will disappear)
-  (required once unless updating or 1st time user)
-- Choose a theme (GitHub)
-- Install CLT then Pillow (only required once)        
-- Restore backup or extras or skip this step 
-- Choose app to Hijack on aTV
-- Follow Setup aTV PlexConnect and Certs guide to setup aTV and load certs (click buttons to reveal mac ip and cert url)
-- Restart aTV to clear cache
-- Try Chosen Hijack on aTV
+- Click ok to install Python 2.7.9 SystemWide (patched for your firewall if needed), Git 2.2.1 that patched the "Git Crit" bug, Git Clone OpenPlex files (300mb give or take) to ~/Library/Application\ Support/OpenPlex, and install the app into the menubar and /Applications
 
-Once complete you can close the installer window and
-use the menubar icon to control PlexConnect. You
-can start, stop and update plexconnect. You may also        
-check the log or quit the app by clicking the exit icon.
-
-## OpenPlex button explanations:
+Once complete you can quit the installer app, delete it and click the menubar icon to control PlexConnect from that point forward
 
 * BE PATIENT WHEN CHOOSING OPTIONS. WAIT FOR PROGRESS BAR/SPINNER TO DISAPPEAR BEFORE MOVING ON TO NEXT STEP!
+
+- Choose a theme (GitHub)
+- Install CLT then Pillow (only required once)      
+- Choose app to Hijack on aTV  
+- Restore backup or extras or skip this step
+- Follow Setup aTV PlexConnect and Certs guide to setup aTV for PlexConnect and load certs (realtime mac ip and cert url provided)
+- Restart aTV to clear cache to prevent errors
+- Try Chosen Hijacked app on aTV
+
+## OpenPlex main app tabs
 
 ## Settings tab
 
