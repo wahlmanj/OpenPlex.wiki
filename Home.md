@@ -1,8 +1,9 @@
-## OpenPlex-installer app and main app instructions:
+## OpenPlex-installer app instructions:
 
 - Click ok to install Python 2.7.9 SystemWide (patched for your firewall if needed), Git 2.2.1 that patched the "Git Crit" bug, Git Clone OpenPlex files (300mb give or take) to ~/Library/Application\ Support/OpenPlex, and install the app into the menubar and /Applications
+- Once complete you can quit the installer app, delete it and click the menubar icon to install and control PlexConnect from that point forward
 
-- Once complete you can quit the installer app, delete it and click the menubar icon to control PlexConnect from that point forward
+## OpenPlex app instructions and tabs
 
 - BE PATIENT WHEN CHOOSING OPTIONS. WAIT FOR PROGRESS BAR/SPINNER TO DISAPPEAR BEFORE MOVING ON TO NEXT STEP!
 
@@ -13,8 +14,6 @@
 - Follow Setup aTV PlexConnect and Certs guide to setup aTV for PlexConnect and load certs (realtime mac ip and cert url provided)
 - Restart aTV to clear cache to prevent errors
 - Try Chosen Hijacked app on aTV
-
-## OpenPlex main app tabs
 
 ## Settings tab
 
