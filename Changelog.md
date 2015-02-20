@@ -302,3 +302,6 @@
 - Fixed continuos log errors on 10.6-10.9 from new PlexConnect status light
 - Removed update check on click to prevent slow app response time during initial click or subsequent clicks (reverted to just initial windowdidload & hour check intervals for updates to improve app stability)
 - Improved installer app to display text of git clone progress
+
+**Openplex 0.5 Changelog**
+- New GUI by CyberGhost
