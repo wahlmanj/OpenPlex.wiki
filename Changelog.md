@@ -120,7 +120,7 @@
 
 **Openplex 0.3.1 Changelog**
 
-- Updated Gui from CyberGhost
+- Updated GUI from CyberGhost
 - New Tab Extras
 - PlexWeb button added
 - Set Log high
@@ -157,7 +157,7 @@
 - added mute boot button to remove the OSX boot startup sound
 - list.cgi and installer.cgi updated for WebConnect
 - Cyberghost84 & Wahlmanj optimized app and multiple GitHub's to increase app speed and save storage space
-- New Gui by cyberghost84
+- New GUI by cyberghost84
 - Removed update (existing users)
 - Started design on openplex.cgi view for webconnect
 - WebConnect cgi created for multiple cgi views
@@ -273,7 +273,7 @@
 - Fix ARC issues with Xcode to bring back 10.6.x support by removing weak references
 
 **Openplex 0.4.2 Changelog**
-- New Gui - CyberGhost84
+- New GUI - CyberGhost84
 - Added Custom folder icons
 - Improved WebConnect error checking
 - Improved all buttons to use textured style
@@ -304,4 +304,4 @@
 - Improved installer app to display text of git clone progress
 
 **Openplex 0.5 Changelog**
-- New GUI by CyberGhost
+- New GUI by CyberGhost84
