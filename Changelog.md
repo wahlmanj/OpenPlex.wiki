@@ -305,3 +305,5 @@
 
 **Openplex 0.5 Changelog**
 - New GUI by CyberGhost84
+- Added boot lock button to app to enable all apps to load @ boot e.g. Plex Media Server and then locks the screen to prevent unauthorized access to your mac while still loading all the apps.
+- Removed "mute boot" button
