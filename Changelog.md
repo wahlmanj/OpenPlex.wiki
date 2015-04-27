@@ -309,4 +309,5 @@
 - Removed "mute boot" button
 - Add icon upload video tutorial
 - Simplified hijack tab into one window with aTV setup guide
-- Fix bug in reboot os x option in WebConnect
+- Fixed bug in reboot OS X option in WebConnect
+- Fixed bug in myplex loader
