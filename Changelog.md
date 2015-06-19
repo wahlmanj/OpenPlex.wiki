@@ -316,3 +316,6 @@
 - Move development theme into custom slot for Wahlman.j's theme
 - Disable preview of wahlman.j's theme until uploaded to youtube
 - Fix myplex & custom certs autoloading when manually or automatically loading custom hoststointercept's
+- Addded custom hosttointercept cert generator
+- Added custom hosttointercept Settings.cfg generator
+- New hijack icons 
