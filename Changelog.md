@@ -308,6 +308,10 @@
 - Added boot lock button to app to enable all apps to load @ boot e.g. Plex Media Server and then locks the screen to prevent unauthorized access to your mac while still loading all the apps.
 - Removed "mute boot" button
 - Add icon upload video tutorial
-- Simplified hijack tab into one window with aTV setup guide
+- Simplified hijack tab into one window with aTV setup guide *Simplified by CyberGhost
 - Fixed bug in reboot OS X option in WebConnect
 - Fixed bug in myplex loader
+- Fix WSJ to use new URL in codebase *Credit goes to @rrgeorge for allowing "-" in hosttointercept
+- Remove custom fork by wahlman.j of CyberGhost's theme
+- Move development theme into custom slot for Wahlman.j's theme
+- Disable preview of wahlman.j's theme until uploaded to youtube
