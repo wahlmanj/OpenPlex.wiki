@@ -315,3 +315,4 @@
 - Remove custom fork by wahlman.j of CyberGhost's theme
 - Move development theme into custom slot for Wahlman.j's theme
 - Disable preview of wahlman.j's theme until uploaded to youtube
+- Fix myplex & custom certs autoloading when manually or automatically loading custom hoststointercept's
