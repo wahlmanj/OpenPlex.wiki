@@ -318,4 +318,7 @@
 - Fix myplex & custom certs autoloading when manually or automatically loading custom hoststointercept's
 - Addded custom hosttointercept cert generator
 - Added custom hosttointercept Settings.cfg generator
-- New hijack icons 
+- New hijack icons
+- 10.10.5 WebConnect button added for new apache2 httpd.conf
+- Moved about notes to about page
+- Moved instructions to Settings tab
