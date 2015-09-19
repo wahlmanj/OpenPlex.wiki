@@ -322,3 +322,4 @@
 - 10.10.5 WebConnect button added for new apache2 httpd.conf
 - Moved about notes to about page
 - Moved instructions to Settings tab
+- Fixed Airplay speakers for OS X 10.11.x
