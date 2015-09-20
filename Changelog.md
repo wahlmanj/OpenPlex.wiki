@@ -323,3 +323,4 @@
 - Moved about notes to about page
 - Moved instructions to Settings tab
 - Fixed Airplay speakers for OS X 10.11.x
+- Add quit Plex Media Server to WebConnect
