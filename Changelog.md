@@ -328,3 +328,4 @@
 - New icon upload added
 - Fix various app instructions (Theme/icon upload tabs)
 - Cleanup code, Remove unused icon
+- Minor gui updates
