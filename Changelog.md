@@ -324,3 +324,7 @@
 - Moved instructions to Settings tab
 - Fixed Airplay speakers for OS X 10.11.x
 - Add quit Plex Media Server to WebConnect
+- Bug fix WebConnect Wahlman.j new theme URL
+- New icon upload added
+- Fix various app instructions (Theme/icon upload tabs)
+- Cleanup code, Remove unused icon
