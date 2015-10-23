@@ -1,15 +1,13 @@
-SIP (System Integrity Protection) also known as rootless is a new feature for El Capitan (10.11.x)
+SIP (System Integrity Protection) also known as rootless is a new feature for El Capitan (10.11.x) and beyond that disables OS X system files from being altered which is a great way to protect against malicious code that could harm your OS. Unfortunately for power users and users that need read/write access into the system directories this is a nuisance to deal with but there is a pretty straightforward way to get access (In all older versions of OS X this didn't even exist).
 
 You must disable it for the OpenPlex installer to work properly since it needs to modify OS X system files and update python systemwide. You can easily do this by holding Command+R at boot to enter recovery mode. Enter a terminal while in Recovery mode and type this:
 
 csrutil disable; reboot
 
-This will disable SIP and now you can run the installer. You can reactivate SIP (if desired) by entering recovery mode again and typical this:
+This will disable SIP and reboot OS X and now you can run the OpenPlex-installer.app. You can reactivate SIP (if desired) by entering recovery mode again and typing this:
 
 csrutil enable; reboot
 
-There was an old way to do this using an app on (10.11.x beta 1) but in newer builds of OS X 10.11.x it does not work anymore:
+There was an old (much simpler) way to do this using an app on (10.11.x beta 1) but in newer builds of OS X 10.11.x it does not work anymore:
 
 http://1i0ny.de/apps/rootlesstoggler/
-
-
