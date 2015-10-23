@@ -1,6 +1,8 @@
 ## Frequently asked questions:
 
+* OpenPlex wont install on El Capitan 10.11.x. Read this on how to fix the issue:
 
+https://github.com/wahlmanj/OpenPlex/wiki/SIP
 
 * The progress bar for installing a theme won't stop after waiting a long time or the app doesn't seem to work at all anymore: There was an error in previous apps causing the folder /usr/local/git/OP to be created without permission and a lot of new changes were made to the app recently to increase the speed of the app immensely. If you notice this error reinstall the app entirely using the new OpenPlex-istaller.app. 
 
