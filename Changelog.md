@@ -329,3 +329,6 @@
 - Fix various app instructions (Theme/icon upload tabs)
 - Cleanup code, Remove unused icon
 - Minor gui updates
+- Disable CyberGhost84 preview
+- Fix various tooltips
+- Add version commit button to check app version (commit)
