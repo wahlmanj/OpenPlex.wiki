@@ -4,6 +4,10 @@
 
   https://github.com/wahlmanj/OpenPlex/wiki/SIP
 
+* OS X server issue(s):
+
+OpenPlex is not designed for OS X server. Some users have been able to get it to work others have not. Trying to debug any issues would be impossible on our end since we do not use server whatsoever. We have tested it on 10.6.x by disabling a few services and were able to get limited functionality in the server.app but never tested it further. Any issues can be posted in the forums but we personally don't provide support for OS X server.
+
 * The progress bar for installing a theme won't stop after waiting a long time or the app doesn't seem to work at all anymore: There was an error in previous apps causing the folder /usr/local/git/OP to be created without permission and a lot of new changes were made to the app recently to increase the speed of the app immensely. If you notice this error reinstall the app entirely using the new OpenPlex-istaller.app. 
 
 * Pillow or it's dependencies won't install properly (fanart doesn't work): This is a known bug that happens occasionally to some users. Unfortunately I did not write the pillow installer script. You have two options 1. Post for assistance and wait until someone debug's the issue or 2. Reinstall your entire Mac OS. We wish we could give you a better solution but outside of the reinstalling of OS X we have yet to see a solution to this known bug. Hopefully it can resolved in the near future.We have made some progress debugging the issue but it seems to be a painstakingly slow process to due so.
