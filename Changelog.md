@@ -332,3 +332,5 @@
 - Disable CyberGhost84 preview
 - Fix various tooltips
 - Add version commit button to check app version (commit)
+- Removed SIP requirement thanks to @zsmeagol for the suggestion 
+- Fixed installer to remove prior SIP disabling requirement
