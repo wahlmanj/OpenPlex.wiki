@@ -337,3 +337,6 @@
 - Improved app installation time immensely by checking if CLT is present & installing it if not. This also bundles git via CLT and uses system installed python systemwide for 10.9.x+.
 - Bug fix Codesign python app for OS X firewall if in use via Openplex-installer.app
 - Optimized installer.app to install OpenPlex faster
+
+**Openplex 0.6 Changelog**
+- New GUI by CyberGhost84
