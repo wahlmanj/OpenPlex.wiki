@@ -5,6 +5,8 @@ MyPlex loaded... (if enabled) // Settings.cfg loaded... (if enabled) // PlexConn
 
 **Other fixes/ideas**
 * Save ATVSettings.cfg per theme
+* Add dock hide/show for 10.11.x+
+* Disable CLT button if already installed on 10.9.x+ (new installer installs CLT by default for 10.9.x)
 * Fix system wide python on 10.6 so PlexConnect.bash doesn't need to use export PATH (If it can be resolved)
 * Better pillow error checking // automatic error fixing (If it can be improved further) 
 * Switch between advanced and basic views (Really needed?)
