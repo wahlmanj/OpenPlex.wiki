@@ -347,3 +347,4 @@
 - Add CLT check in OpenPlex.app
 - Add CLT dialog in installer.app to display when not installed
 - Fix loaders (requires script editor 2.7 when editing/saving and importing back into Xcode)
+- Fixed OpenPlex.app to be SIP compliant by moving all scripts from /usr/bin to /usr/local/bin and exporting paths
