@@ -340,3 +340,10 @@
 
 **Openplex 0.6 Changelog**
 - New GUI by CyberGhost84
+- Add Settings.cfg easy editing
+- Multiple bug fixes
+- Add python firewall codesign button
+- Add trash can warning removal 
+- Add CLT check in OpenPlex.app
+- Add CLT dialog in installer.app to display when not installed
+- Fix loaders (requires script editor 2.7 when editing/saving and importing back into Xcode)
