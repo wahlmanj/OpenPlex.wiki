@@ -348,3 +348,5 @@
 - Add CLT dialog in installer.app to display when not installed
 - Fix loaders (requires script editor 2.7 when editing/saving and importing back into Xcode)
 - Fixed OpenPlex.app to be SIP compliant by moving all scripts from /usr/bin to /usr/local/bin and exporting paths
+- Replaced __HOME__ with ~ in appweb.bash to simplify code & improve installer
+- Added opening app automatically after updating app (requires allow in System Preferences.app/security & privacy/privacy by checking the box for opener.app.
