@@ -352,3 +352,7 @@
 - Added opening app automatically after updating app (El Capitan only)
 - Added note to icon tab that only CyberGhost84 & Wahlman.j theme's currently can upload icon
 - Redesigned GUI by CyberGhost84
+- Removed fanartcache backup/restoration & viewing. Kept delete
+fanartcache since section icons can’t be removed due to mediabadges
+location in /assets/thumbnails/mediabadges.
+- Bug fix on all theme's for changed custom section icons locations
