@@ -356,3 +356,7 @@
 fanartcache since section icons can’t be removed due to mediabadges
 location in /assets/thumbnails/mediabadges.
 - Bug fix on all theme's for changed custom section icons locations
+- Add new view for WebConnect "safari iOS view"
+- Add & enable preview for Wahlman.j theme
+- Add Website button to settings tab
+- bug fix webconnect to prevent permission errors in sudoers from using root instead of default user
