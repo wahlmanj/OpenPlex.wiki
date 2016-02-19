@@ -360,3 +360,6 @@ location in /assets/thumbnails/mediabadges.
 - Add & enable preview for Wahlman.j theme
 - Add Website button to settings tab
 - bug fix webconnect to prevent permission errors in sudoers from using root instead of default user
+- New theme demo video from CyberGhost84
+- GUI update & remove unused icons by CyberGhost84
+- Bug fix new PlexConnect custom icon
