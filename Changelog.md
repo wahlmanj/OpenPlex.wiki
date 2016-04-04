@@ -364,3 +364,4 @@ location in /assets/thumbnails/mediabadges.
 - New theme demo video from CyberGhost84
 - GUI update & remove unused icons by CyberGhost84
 - Bug fix new PlexConnect custom icon
+- Enable UAS V2 (WebTools)
