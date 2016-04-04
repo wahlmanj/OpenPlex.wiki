@@ -332,6 +332,7 @@
 - Disable CyberGhost84 preview
 - Fix various tooltips
 - Add version commit button to check app version (commit)
+- Enable UAS V2 (WebTools)
 - Removed SIP requirement thanks to @zsmeagol for the suggestion fixes OS X 10.11 server bug calendar/contacts
 - Fixed installer to remove prior SIP disabling requirement on 10.11.x
 - Improved app installation time immensely by checking if CLT is present & installing it if not. This also bundles git via CLT and uses system installed python systemwide for 10.9.x+.
